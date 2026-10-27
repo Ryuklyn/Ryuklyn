@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# 👋 Hi, I'm Rueksh Maharjan
+# 👋 Hi, I'm Rukesh Maharjan
 
 🚀 Full-stack developer & project-focused builder  
 💡 Passionate about turning ideas into scalable, real-world products  
